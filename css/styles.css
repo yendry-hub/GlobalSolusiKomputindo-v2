@@ -34,8 +34,9 @@
   --shadow-md: 0 16px 40px rgba(24, 22, 21, 0.11);
   --shadow-dark: 0 22px 52px rgba(0, 0, 0, 0.3);
 
-  --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow Semi Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Barlow Semi Condensed', 'Barlow', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-ui: 'Barlow', 'Barlow Semi Condensed', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   --container-max: 1180px;
   --header-height: 76px;
@@ -56,12 +57,14 @@ html {
 body {
   margin: 0;
   font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 1.68;
+  font-size: 17px;
+  line-height: 1.62;
   color: var(--text-primary);
   background-color: var(--bg-canvas);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 img {
@@ -87,9 +90,9 @@ h4 {
   font-family: var(--font-display);
   color: var(--ink-dark);
   margin-top: 0;
-  font-weight: 700;
-  line-height: 1.18;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: 0.015em;
 }
 
 .container {
@@ -218,9 +221,9 @@ h4 {
 
 .brand-name {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.06rem;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  font-size: 1.28rem;
+  letter-spacing: 0.02em;
   color: var(--ink-dark);
 }
 
@@ -535,10 +538,10 @@ h4 {
 .hero-slide-content .hero-h1-clone {
   color: #ffffff;
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(2.15rem, 4.1vw, 3.25rem);
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  font-size: clamp(2.55rem, 4.6vw, 3.85rem);
+  line-height: 1.08;
+  letter-spacing: 0.015em;
   margin: 0 0 18px;
 }
 
@@ -673,7 +676,7 @@ h4 {
 
 .page-hero h1 {
   color: #ffffff;
-  font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
   margin-bottom: 14px;
   max-width: 780px;
 }
@@ -763,7 +766,7 @@ h4 {
 }
 
 .section-header h2 {
-  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
   margin-bottom: 12px;
 }
 
