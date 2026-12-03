@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yendry-hub.github.io/GlobalSolusiKomputindo-v2/sitemap.xml
