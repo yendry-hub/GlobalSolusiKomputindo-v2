@@ -790,49 +790,91 @@ h4 {
 }
 
 /* ==========================================================================
-   3-Column Pillars ("Kenapa Memilih Kami")
+   3-Column Pillars ("Kenapa Memilih Kami") — Outstanding Contrast Cards
    ========================================================================== */
+.section-pillars {
+  background: linear-gradient(180deg, #f5efe7 0%, #fbf9f6 100%);
+  border-bottom: 1px solid var(--border);
+}
+
 .pillars-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 28px;
 }
 
 .pillar-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 30px 26px;
-  box-shadow: var(--shadow-xs);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  background: linear-gradient(160deg, #27221f 0%, #171412 100%);
+  color: #f6f2ec;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 4px solid var(--copper);
+  border-radius: var(--radius-lg);
+  padding: 36px 30px 34px;
+  box-shadow:
+    0 22px 44px rgba(24, 22, 21, 0.2),
+    0 8px 18px rgba(24, 22, 21, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
 }
 
 .pillar-card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-sm);
+  transform: translateY(-6px);
+  box-shadow:
+    0 30px 58px rgba(24, 22, 21, 0.28),
+    0 12px 24px rgba(194, 86, 45, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.pillar-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
 }
 
 .pillar-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: var(--copper-tint);
-  color: var(--copper);
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #d96538 0%, #b34820 100%);
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 18px;
+  box-shadow: 0 12px 24px rgba(194, 86, 45, 0.36);
+  transition: transform 0.24s ease;
+}
+
+.pillar-card:hover .pillar-icon {
+  transform: scale(1.06);
+}
+
+.pillar-num {
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.11);
+  letter-spacing: 0.04em;
+  user-select: none;
 }
 
 .pillar-card h3 {
-  font-size: 1.2rem;
-  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 1.78rem;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: 0.015em;
+  margin-bottom: 14px;
 }
 
 .pillar-card p {
   margin: 0;
-  color: var(--text-secondary);
-  font-size: 0.95rem;
+  color: #efe9e1;
+  font-size: 1.09rem;
+  font-weight: 600;
+  line-height: 1.52;
 }
 
 /* ==========================================================================
